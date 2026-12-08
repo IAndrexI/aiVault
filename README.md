@@ -1,6 +1,13 @@
 # aiVault: Sovereign AI Agent Memory & Personality Stack
 
+<p align="left">
+  <img src="./assets/ai-vault.svg" alt="aiVault (#18 Av)" width="96">
+</p>
+
 A composable, self-hosted, and future-proof long-term memory architecture for AI agents (Antigravity IDE, Cursor, Claude Code, and self-hosted local agents).
+
+- **Ecosystem Catalog:** See [`ECOSYSTEM.md`](./ECOSYSTEM.md) for the complete 44-element Protutech Periodic Table inventory and endpoints.
+- **Periodic Table Logo Suite:** Unified branding derived from the ProtutechChat Cloud "P" mark (`assets/_sheet.png`).
 
 ---
 
